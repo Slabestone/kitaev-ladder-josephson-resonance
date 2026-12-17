@@ -1,5 +1,7 @@
 # Kitaev-ladder Josephson resonance: selected research resources
 
+**2026-12-17 revision:** The five-figure revised manuscript resources are archived in [revision-2026-12-17](revision-2026-12-17/README.md). The material described below corresponds to the historical 2026-10-10 submission snapshot.
+
 Research resources for **Resonant suppression of the π-type Josephson component in a Kitaev-ladder junction** (Cheng-Rong Xie, Hiroki Tsuchiura, Yukio Tanaka).
 
 The current submission snapshot is `submission-2026-10-10`, corresponding to the seven-figure v6 manuscript. It contains selected finite-BdG and recursive-Green-function implementations, numerical scan caches, the current manuscript figure exports, and independent checks of the analytical coefficients. This is a selected reproducibility archive; it does not contain every original simulation output or a complete production pipeline for every panel.
